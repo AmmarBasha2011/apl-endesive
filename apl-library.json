@@ -1,0 +1,20 @@
+{
+  "name": "endesive",
+  "package": "endesive",
+  "version": "1.0.0",
+  "title": "مكتبة endesive — مكتبة endesive للغة APL للغة APL",
+  "description": "مكتبة endesive للغة APL. كلمات عربية للغة APL تلف حزمة endesive.",
+  "entry": "endesive_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "endesive"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "endesive"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-endesive"
+}
