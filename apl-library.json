@@ -3,7 +3,7 @@
  "package": "endesive",
  "version": "1.0.0",
  "title": "مكتبة endesive للغة APL",
- "description": "مكتبة endesive للغة APL. كلمات عربية للغة APL تلف حزمة endesive.",
+ "description": "التوقيع الرقمي للمستندات بأسماء عربية: PDF وS/MIME وXML وإعداد المظهر.",
  "entry": "endesive_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
